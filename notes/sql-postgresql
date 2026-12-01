@@ -1,0 +1,2 @@
+-- The command 'TOP':
+##'TOP' in MYSQL refers to 'FETCHFIRST num ROWS' or 'LIMIT' 
