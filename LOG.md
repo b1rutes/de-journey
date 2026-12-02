@@ -44,6 +44,22 @@
 
 ## Entries
 
+### 2026-12-02 · Week 3 · Git
+
+**Time spent:**  1h
+
+**Question or achievement today:**
+Achievement: Learnt git commands like 'diff', 'log' for log history, comparing two files and telling the changes made.
+
+**What I did first (my first approach):**
+Applying the commands in side terminal.
+
+**What I finally did (final solution):**
+Applied the commands in the git tracking changes made in de-journey repo.
+
+**Comment:**
+Understandable.
+
 ### 2026-11-26 · Week 2 · GIT AND VERSION CONTROL
 
 **Time spent:**  45 MIN
@@ -66,7 +82,7 @@ Created a repo, checked its status, added files to staging area, commited change
 
 **Question or achievement today:**
 
--Achievement: Learnt DDL and DML Queries 
+-Achievement: Learnt DDL and DML Queries
 
 **What I did first (my first approach):**
 
@@ -74,7 +90,7 @@ No questions done
 
 **What I finally did (final solution):**
 
-No Questions done.
+No questions done.
 
 ### 2026-11-24 · Week 2 · SQL
 
