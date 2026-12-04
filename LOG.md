@@ -44,6 +44,24 @@
 
 ## Entries
 
+### 2026-12-04 · Week 3 · Python
+
+**Time spent:**  3h
+
+**Question or achievement today:**
+
+-Achievement: Working with API (endpoints, keys, parameters) & Environment variables(creating them and using them). 
+
+-LeetCode #015 3sum : Finding all unique triplets that sum up to zero in a list.
+
+**What I did first (my first approach):**
+
+Using three loops checking a number against other two.(which was slow for long lists.)
+
+**What I finally did (final solution):**
+
+"see python/leetcode/015-3sum.py"
+
 ### 2026-12-02 · Week 3 · Git
 
 **Time spent:**  1h
