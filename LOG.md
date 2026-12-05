@@ -44,15 +44,23 @@
 
 ## Entries
 
+### Week 3 review
+
+- Hours studied this week: 7h
+- SQL problems solved this week / total: 1 SQL & 1 python
+- What shipped: SQL, Git commands(diff, --staged,...) , Python(using two pointers)
+- What blocked me: Taking time on questions.
+- Plan for next week: Learning SQL and psql as a tool.
+
 ### 2026-12-04 · Week 3 · Python
 
 **Time spent:**  3h
 
 **Question or achievement today:**
 
--Achievement: Working with API (endpoints, keys, parameters) & Environment variables(creating them and using them). 
+- Achievement: Working with API (endpoints, keys, parameters) & Environment variables(creating them and using them). 
 
--LeetCode #015 3sum : Finding all unique triplets that sum up to zero in a list.
+- LeetCode #015 3sum : Finding all unique triplets that sum up to zero in a list.
 
 **What I did first (my first approach):**
 
@@ -67,7 +75,7 @@ Using three loops checking a number against other two.(which was slow for long l
 **Time spent:**  1h
 
 **Question or achievement today:**
-Achievement: Learnt git commands like 'diff', 'log' for log history, comparing two files and telling the changes made.
+- Achievement: Learnt git commands like 'diff', 'log' for log history, comparing two files and telling the changes made.
 
 **What I did first (my first approach):**
 Applying the commands in side terminal.
@@ -84,7 +92,7 @@ Understandable.
 
 **Question or achievement today:**
 
--Achievement: Learnt what is version control and git with some of its commands like add, commit, status,...
+- Achievement: Learnt what is version control and git with some of its commands like add, commit, status,...
 
 **What I did first (my first approach):**
 
@@ -100,7 +108,7 @@ Created a repo, checked its status, added files to staging area, commited change
 
 **Question or achievement today:**
 
--Achievement: Learnt DDL and DML Queries
+- Achievement: Learnt DDL and DML Queries
 
 **What I did first (my first approach):**
 
@@ -116,13 +124,13 @@ No questions done.
 
 **Question or achievement today:**
 
--Achievement: Learnt SELECT Queries and some clauses : DISTINCT, FROM, GROUP BY, ORDER BY, HAVING, OFFSET, LIMIT, FETCH FIRST.
+- Achievement: Learnt SELECT Queries and some clauses : DISTINCT, FROM, GROUP BY, ORDER BY, HAVING, OFFSET, LIMIT, FETCH FIRST.
 
--LeetCode #0620 Not boring : Finding movies with odd id and a description not equal to 'boring'
+- LeetCode #0620 Not boring : Finding movies with odd id and a description not equal to 'boring'
 
--LeetCode #1757 Recyclable and Low fat products: Finding products that are recyclable and low fat products.
+- LeetCode #1757 Recyclable and Low fat products: Finding products that are recyclable and low fat products.
 
--LeetCode #0595 Big countries : Finding Big countries from a table based on the conditions set on area and population.
+- LeetCode #0595 Big countries : Finding Big countries from a table based on the conditions set on area and population.
 
 **What I did first (my first approach):**
 
